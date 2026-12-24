@@ -1,0 +1,22 @@
+name: Build Scroll Zoom
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  windows:
+    name: Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: scroll-zoom-windows
+          path: ${{ steps.build.outputs.build-output }}/*.geode
+          if-no-files-found: error

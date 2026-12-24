@@ -1,0 +1,35 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "bobbyboy.scroll-zoom",
+	"name": "Scroll Zoom",
+	"version": "v1.0.0",
+	"developer": "bobbyboy",
+	"description": "Zoom in the editor with your scroll wheel",
+	"tags": ["editor", "utility"],
+	"settings": {
+		"zoom-speed": {
+			"type": "float",
+			"name": "Zoom Speed",
+			"description": "How much each scroll zooms.",
+			"default": 1.0,
+			"min": 0.25,
+			"max": 4.0,
+			"control": { "slider-step": 0.25 }
+		},
+		"zoom-to-mouse": {
+			"type": "bool",
+			"name": "Zoom To Mouse",
+			"description": "Zoom towards your <cy>mouse</c> instead of the middle of the screen.",
+			"default": true
+		},
+		"invert": {
+			"type": "bool",
+			"name": "Flip Direction",
+			"description": "Scroll up to zoom <co>out</c> and down to zoom <cg>in</c>.",
+			"default": false
+		}
+	}
+}
