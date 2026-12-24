@@ -1,0 +1,36 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "bobbyboy.song-finder",
+	"name": "Song Finder",
+	"version": "v1.0.0",
+	"developer": "bobbyboy",
+	"description": "Find every level that uses a song",
+	"tags": ["online", "interface", "music"],
+	"settings": {
+		"default-sort": {
+			"type": "string",
+			"name": "Default Sort",
+			"description": "How levels are sorted when you first open a song.",
+			"default": "Downloads",
+			"one-of": ["Downloads", "Likes", "Trending", "Recent"]
+		},
+		"default-rated": {
+			"type": "bool",
+			"name": "Rated By Default",
+			"description": "Start with the <cy>Rated</c> filter turned on.",
+			"default": false
+		},
+		"show-in-lists": {
+			"type": "bool",
+			"name": "Show In Song Lists",
+			"description": "Also show the button on every song in the saved songs and music library lists.",
+			"default": true
+		}
+	}
+}
